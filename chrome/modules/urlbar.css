@@ -1,11 +1,21 @@
 /* ===== URL BAR STYLING ===== */
 
-/* Make URL bar transparent with blur effect */
-#urlbar-background {
-  --toolbar-field-background-color: transparent !important;
-  background-color: #00000000 !important;
-  backdrop-filter: blur(6px) !important;
+/* Override toolbar field background variable */
+@media not (prefers-contrast) {
+  :root {
+    --toolbar-field-background-color: light-dark(transparent, transparent) !important;
+  }
 }
+
+/* Make URL bar container transparent to allow translucent effect */
+#urlbar-container {
+  background-color: transparent !important;
+}
+
+/* Make URL bar background transparent with blur effect */
+#urlbar-background {
+  background-color: #00000000 !important;
+  backdrop-filter: blur(6px) !important;}
 
 /* ===== URL BAR SEARCH MODE STYLING ===== */
 

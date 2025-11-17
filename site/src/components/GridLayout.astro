@@ -33,13 +33,15 @@ const { title } = Astro.props;
     /* Font Faces */
     @font-face {
         font-family: "Redaction35";
-        src: url("/fonts/Redaction_35-Regular.woff2") format("woff");
+        src: url("/../../public/fonts/Redaction_35-Regular.woff2")
+            format("woff");
         font-weight: normal;
         font-style: normal;
     }
     @font-face {
         font-family: "DepartureMono";
-        src: url("/fonts/DepartureMono-Regular.woff2") format("woff");
+        src: url("/../../public/fonts/DepartureMono-Regular.woff2")
+            format("woff");
         font-weight: normal;
         font-style: normal;
     }
@@ -101,9 +103,9 @@ const { title } = Astro.props;
     }
 
     /* Mobile - keep 3 columns but make sides visible */
-    @media (max-width: 900px) {
+    @media (max-width: 700px) {
         .gl {
-            grid-template-columns: 8px 1fr 8px;
+            grid-template-columns: 2px 1fr 2px;
         }
     }
 </style>
