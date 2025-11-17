@@ -20,7 +20,15 @@ import screenshot from "../images/screenshot.png";
 
     <!-- Row 2: Description -->
     <GridRow>
-        <p>A minimal theme for Firefox</p>
+        <p>A modern, translucent Firefox theme with modular CSS architecture</p>
+    </GridRow>
+
+    <!-- Row 2.5: Actions -->
+    <GridRow>
+        <div class="actions">
+            <a href="/configurator" class="btn-primary">🎨 Customize Theme</a>
+            <a href="https://github.com/sohansubhash/substrate" class="btn-secondary">📦 View on GitHub</a>
+        </div>
     </GridRow>
 
     <!-- Row 3: Screenshot -->
@@ -31,3 +39,53 @@ import screenshot from "../images/screenshot.png";
     <!-- Footer Row -->
     <FooterRow />
 </GridLayout>
+
+<style>
+    .actions {
+        display: flex;
+        gap: 1rem;
+        justify-content: center;
+        flex-wrap: wrap;
+    }
+
+    .btn-primary,
+    .btn-secondary {
+        display: inline-block;
+        padding: 0.75rem 1.5rem;
+        border-radius: 6px;
+        font-size: 1rem;
+        font-weight: 600;
+        text-decoration: none;
+        transition: all 0.2s;
+    }
+
+    .btn-primary {
+        background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+        color: white;
+    }
+
+    .btn-primary:hover {
+        transform: translateY(-2px);
+        box-shadow: 0 4px 12px rgba(102, 126, 234, 0.4);
+    }
+
+    .btn-secondary {
+        background: #f5f5f5;
+        color: #333;
+    }
+
+    .btn-secondary:hover {
+        background: #e0e0e0;
+    }
+
+    @media (prefers-color-scheme: dark) {
+        .btn-secondary {
+            background: #3a3a3a;
+            color: #e0e0e0;
+        }
+
+        .btn-secondary:hover {
+            background: #4a4a4a;
+        }
+    }
+</style>
